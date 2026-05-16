@@ -1,6 +1,6 @@
 # 🎵 Spotify Streaming Analytics — SQL Portfolio Project
 
-> **Role:** Junior Data Analyst
+> **Role:** aspiring product analyst
 > **Dataset:** Spotify Top Tracks & Artist Streaming Data (2023)
 > **Tools:** SQL (PostgreSQL / SQLite), Data Visualization
 > **Focus:** Business Insights · Revenue Analysis · User Behavior
